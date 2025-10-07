@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //1.
+     let jam_masuk = parseInt(prompt("Jam masuk kerja (1-12):"));
+    let jam_keluar = parseInt(prompt("Jam keluar kerja (1-12):"));
+    let lama_kerja = 0;
+
+    if (jam_masuk < jam_keluar) {
+    lama_kerja = jam_keluar - jam_masuk;
+    alert(`Lama kerja adalah ${lama_kerja} jam`);
+    } else if (jam_masuk > jam_keluar) {
+    lama_kerja = (12 - jam_masuk) + jam_keluar;
+    alert(`Lama kerja adalah ${lama_kerja} jam`);
+    } else {
+    alert("Lama kerja 0 jam");
+    }
+
+    //2.
+    // let jam_masuk = parseInt(prompt("Jam masuk parkir (1-12):"));
+    // let jam_keluar = parseInt(prompt("Jam keluar parkir (1-12):"));
+    // let tarif_awal = 1500;
+    // let tarif_akhir = 0;
+    // let lama_parkir = 0;
+
+    // if (jam_masuk < jam_keluar) {
+    // lama_parkir = jam_keluar - jam_masuk;
+    // } else if (jam_masuk > jam_keluar) {
+    // lama_parkir = (12 - jam_masuk) + jam_keluar;
+    // }
+
+    // if (lama_parkir <= 2) {
+    // tarif_akhir = tarif_awal;
+    // } else {
+    // tarif_akhir = tarif_awal + (lama_parkir - 2) * 1000;
+    // }
+
+    // alert(`Lama parkir = ${lama_parkir} jam. Tarif parkirnya Rp ${tarif_akhir}`);
+
+        //3.
+        // let jm_jam = parseInt(prompt("Masukkan jam masuk (jam):"));
+        // let jm_menit = parseInt(prompt("Masukkan jam masuk (menit):"));
+        // let jk_jam = parseInt(prompt("Masukkan jam keluar (jam):"));
+        // let jk_menit = parseInt(prompt("Masukkan jam keluar (menit):"));
+
+        // let masuk = jm_jam * 60 + jm_menit;
+        // let keluar = jk_jam * 60 + jk_menit;
+        // let total = keluar - masuk;
+
+        // if (total < 0) {
+        // total += 12 * 60; // lewat tengah
+        // }
+
+        // let jam = Math.floor(total / 60);
+        // let menit = total % 60;
+
+        // alert(`Lama waktu = ${jam} jam ${menit} menit`);
+
+        //4.
+        // let jam = parseInt(prompt("Masukkan jam (0–23):"));
+        // let menit = parseInt(prompt("Masukkan menit (0–59):"));
+        // menit++;
+        // if (menit == 60) {
+        // menit = 0;
+        // jam++;
+        // }
+        // alert(`Hasil setelah dinaikkan 1 menit: ${jam} jam ${menit} menit`);
+
+        //5.
+         // let x = prompt("masukkan jumlah peserta");
+        //       x = parseInt(x);
+
+        //       if (x % 7 == 0) {
+        //         alert(`jumlah mobil yang disediakan = ` + x / 7);
+        //       } else {
+        //         alert(`jumlah mobil yang disediakan = ` + (parseInt(x / 7) + 1));
+        //       }
+
+        //6
+        // let n = parseInt(prompt("Masukkan N hari yang akan datang (0 = Senin):"));
+        // let hari = ["SENIN", "SELASA", "RABU", "KAMIS", "JUMAT", "SABTU", "MINGGU"];
+        // let hasil = n % 7;
+        // alert(`${n} hari yang akan datang adalah hari ${hari[hasil]}`);
+
+        //7
+        // let angka = parseInt(prompt("Masukkan bilangan (1–99):"));
+        // let satuan = ["", "SATU", "DUA", "TIGA", "EMPAT", "LIMA", "ENAM", "TUJUH", "DELAPAN", "SEMBILAN"];
+        // let kalimat = "";
+
+        // if (angka == 10) kalimat = "SEPULUH";
+        // else if (angka == 11) kalimat = "SEBELAS";
+        // else if (angka < 10) kalimat = satuan[angka];
+        // else if (angka < 20) kalimat = `${satuan[angka - 10]} BELAS`;
+        // else {
+        // let puluhan = Math.floor(angka / 10);
+        // let sisa = angka % 10;
+        // kalimat = `${satuan[puluhan]} PULUH`;
+        // if (sisa > 0) kalimat += ` ${satuan[sisa]}`;
+        // }
+
+        // alert(kalimat);
+    </script>
+</body>
+</html>
